@@ -111,7 +111,6 @@ int addMember(Phone_Book* phone_book, int length, Phone_Book newMember)
 
     realloc(phone_book, sizeof(Phone_Book) * length);
 
-    //phone_book[length - 1] = newMember;
     phone_book[length - 1].setName(newMember.getName());
 
     return length;
